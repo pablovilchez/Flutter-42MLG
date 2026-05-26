@@ -20,7 +20,7 @@ Este script mueve toda la carga pesada al `goinfre` (el disco duro sólido local
 Abre una terminal limpia en tu Mac/Ubuntu y ejecuta este comando para lanzar el asistente interactivo:
 
 ```bash
-curl -sO https://gist.githubusercontent.com/pablovilchez/d91c235acf417a4f44bd20eb6f356839/raw/setup_flutter_42mlg.sh && chmod +x setup_flutter_42mlg.sh
+curl -sO https://gist.githubusercontent.com/pablovilchez/d91c235acf417a4f44bd20eb6f356839/raw/setup_flutter_42mlg.sh && chmod +x setup_flutter_42mlg.sh && ./setup_flutter_42mlg.sh
 ```
 
 ## 🛠️ ¿Qué hace este script bajo el capó?
